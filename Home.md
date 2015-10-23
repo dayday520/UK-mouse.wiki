@@ -1,1 +1,1 @@
-home
+idea proposal
