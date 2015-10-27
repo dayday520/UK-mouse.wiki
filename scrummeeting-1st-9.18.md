@@ -1,6 +1,6 @@
 # Scrum meeting
-Scrum meeting <br>
-                           2015/9/18
+
+2015/9/18<br>
 黄嘉敏
 1、在过去一周中做了什么
 在过去一周，我通过借来的书籍以及百度，尝试搭建Android studio 的环境，安装下载这个Android studio
