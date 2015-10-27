@@ -1,10 +1,10 @@
 # App Name
 ## 英国老鼠
 # Team member
-张立稳   Liven1993  <br>
-黄嘉敏   Ashley05   <br>
-李  欣     dayday520  <br>
-周  娟     LaizyCat   <br>
+* 张立稳   Liven1993  
+* 黄嘉敏   Ashley05   <br>
+* 李  欣     dayday520  <br>
+* 周  娟     LaizyCat   <br>
 
 # idea proposal
 * [idea proposal](https://github.com/dayday520/UK-mouse/wiki/idealproposal)
