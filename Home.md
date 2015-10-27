@@ -16,7 +16,13 @@
 * [product backlog](https://github.com/dayday520/UK-mouse/issues/1)
 
 #Architecture &Design
-*
+*Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
+#Content
+*Link to the content (questionnaire, pictures, links etc…)
+This may be in GitHub issues and labelled as Content
+We need to have access to all the content in one click!
+
 # Scrum meeting 
 * [scrum meeting by 9.18](https://github.com/dayday520/UK-mouse/wiki/scrummeeting-1st-9.18)
 * [scrum meeting by 9.25](https://github.com/dayday520/UK-mouse/wiki/Scrummeeting-2nd-9.25)
@@ -24,18 +30,32 @@
 * [scrum meeting by 10.16]
 * [scrum meeting by 10.23]
 
+#Demo & Retrospectives
+
+#Testing
+*Sprting1
+*Sprting2
+*Sprting3
+
+#Process description
+
+#Communications
+
+#Calendar 
+
+#Tools
+*GitHub
+*Git
+*Android Studio
+*Word
+*Telephone
+
 # SprintPlanning
 * [sprint planning 1](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning1)
 * [sprint planning 2]
 * [sprint planning 3]
 
-# Product backlog
-* [product backlog]
-
 #SoftwareProcessReflection
 *[Reflection on the software engineering process]
 
-#teamscrumagile
-*[teamscrumagile]
 
-#
