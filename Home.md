@@ -33,9 +33,9 @@ We need to have access to all the content in one click!
 #Demo & Retrospectives
 
 #Testing
-* Sprting1
-* Sprting2
-* Sprting3
+* Sprint1
+* Sprint2
+* Sprint3
 
 #Process description
 
@@ -52,7 +52,7 @@ We need to have access to all the content in one click!
 
 # SprintPlanning
 * [sprint planning 1](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning1)
-* [sprint planning 2]
+* [sprint planning 2](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning2)
 * [sprint planning 3]
 
 #SoftwareProcessReflection
