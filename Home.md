@@ -1,14 +1,19 @@
 # App Name
 ## 英国老鼠
-# Team member
+# Team 
 * 张立稳（Liven1993）940282621@qq.com Product Owner  
 * 黄嘉敏 (Ashley05) 704349913@qq.com  Scrum Master  
 * 李  欣 (dayday520)261983706@qq.com  developer
-* 周  娟 (LaizyCat)834760508@qq.com   developer   
+* 周  娟 (LaizyCat)834760508@qq.com   developer  
+ 
 # Short description of the app
 * Children can watch videos ,listen music and watch pictures in the app so that they can learn simple words in English.
-# idea proposal
+
+# Idea Proposal
 * [idea proposal](https://github.com/dayday520/UK-mouse/wiki/idealproposal)
+
+# Product Backlog
+* 
 
 # Scrum meeting 
 * [scrum meeting by 9.18](https://github.com/dayday520/UK-mouse/wiki/scrummeeting-1st-9.18)
