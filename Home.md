@@ -15,3 +15,7 @@
 * [scrum meeting by 10.9](https://github.com/dayday520/UK-mouse/wiki/Scrummeeting-10.9)
 * [scrum meeting by 10.16]<br>
 * [scrum meeting by 10.23]<br>
+
+# SprintPlanning
+* [sprint planning 1](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning1)
+* [sprint planning 2]
