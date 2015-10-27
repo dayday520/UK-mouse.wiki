@@ -17,7 +17,7 @@ Decompose each story into tasks（把每一个故事分解成任务）<br>
 ○	#T4 -给US1中准备好的图片分配现有的或制作的声音信息<br>
 ○	#T5 - 通过代码在app中实现触摸图像播放相应的声音<br>
 ○	#T6 - 通过代码在app中实现触摸图像播放相应的提示信息图片或声音<br>
-* Assign the tasks to dev（将任务分配到开发）
+* Assign the tasks to dev（将任务分配到开发）<br>
 ●	#T1<br>
 ○	Developer: 周娟<br>
 ○	Time: 6 Hours<br>
