@@ -1,10 +1,10 @@
 # App Name
 ## 英国老鼠
 # Team member
-* 张立稳   Liven1993  
-* 黄嘉敏   Ashley05  
-* 李  欣     dayday520  
-* 周  娟     LaizyCat   
+* 张立稳（Liven1993）940282621@qq.com Product Owner  
+* 黄嘉敏 (Ashley05) 704349913@qq.com  Scrum Master  
+* 李  欣 (dayday520)261983706@qq.com  developer
+* 周  娟 (LaizyCat)834760508@qq.com   developer   
 
 # idea proposal
 * [idea proposal](https://github.com/dayday520/UK-mouse/wiki/idealproposal)
