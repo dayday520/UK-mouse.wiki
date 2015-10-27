@@ -1,11 +1,11 @@
 # Sprint Planning 1
 Sprint goal
 
-List the US you will implement
-●	 #US1 – 字母点读模块
-●	#US2 – 英语对话模块
+* List the US you will implement
+1. 字母滑动模块
+2. 英语对话模块
 Label（标题、标签）
-Sprint 1 backlog
+* Sprint 1 backlog
 Decompose each story into tasks（把每一个故事分解成任务）
 ●	 #US1
 ○	#T1 – 从网上或其他途径选择或制作20-30个文字图片
