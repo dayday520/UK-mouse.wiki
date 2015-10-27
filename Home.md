@@ -1,10 +1,10 @@
 # App Name
 ## 英国老鼠
 # Team 
-* 张立稳（Liven1993）940282621@qq.com Product Owner  
-* 黄嘉敏 (Ashley05) 704349913@qq.com  Scrum Master  
-* 李  欣 (dayday520)261983706@qq.com  developer
-* 周  娟 (LaizyCat)834760508@qq.com   developer  
+* 张立稳（Liven1993） 940282621@qq.com   Product Owner  
+* 黄嘉敏 (Ashley05)   704349913@qq.com   Scrum Master  
+* 李  欣 (dayday520)  261983706@qq.com   developer
+* 周  娟 (LaizyCat)   834760508@qq.com   developer  
  
 # Short description of the app
 * Children can watch videos ,listen music and watch pictures in the app so that they can learn simple words in English.
@@ -16,10 +16,10 @@
 * [product backlog](https://github.com/dayday520/UK-mouse/issues/1)
 
 #Architecture &Design
-*Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+* Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
 #Content
-*Link to the content (questionnaire, pictures, links etc…)
+* Link to the content (questionnaire, pictures, links etc…)
 This may be in GitHub issues and labelled as Content
 We need to have access to all the content in one click!
 
@@ -33,9 +33,9 @@ We need to have access to all the content in one click!
 #Demo & Retrospectives
 
 #Testing
-*Sprting1
-*Sprting2
-*Sprting3
+* Sprting1
+* Sprting2
+* Sprting3
 
 #Process description
 
@@ -44,11 +44,11 @@ We need to have access to all the content in one click!
 #Calendar 
 
 #Tools
-*GitHub
-*Git
-*Android Studio
-*Word
-*Telephone
+* GitHub
+* Git
+* Android Studio
+* Word
+* Telephone
 
 # SprintPlanning
 * [sprint planning 1](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning1)
@@ -56,6 +56,6 @@ We need to have access to all the content in one click!
 * [sprint planning 3]
 
 #SoftwareProcessReflection
-*[Reflection on the software engineering process]
+* [Reflection on the software engineering process]
 
 
