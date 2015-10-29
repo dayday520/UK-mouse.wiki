@@ -28,7 +28,7 @@ We need to have access to all the content in one click!
 * [scrum meeting by 9.25](https://github.com/dayday520/UK-mouse/wiki/Scrummeeting-2nd-9.25)
 * [scrum meeting by 10.9](https://github.com/dayday520/UK-mouse/wiki/Scrummeeting-10.9)
 * [scrum meeting by 10.16](https://github.com/dayday520/UK-mouse/wiki/Scrummeeting10.16)
-* [scrum meeting by 10.23]
+* [scrum meeting by 10.23](https://github.com/dayday520/UK-mouse/wiki/Scrummeeting10.25)
 
 #Demo & Retrospectives
 
