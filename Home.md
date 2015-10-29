@@ -53,7 +53,7 @@ We need to have access to all the content in one click!
 # SprintPlanning
 * [sprint planning 1](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning1)
 * [sprint planning 2](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning2)
-* [sprint planning 3]
+* [sprint planning 3](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning3)
 
 #SoftwareProcessReflection
 * [Reflection on the software engineering process]
