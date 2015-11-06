@@ -23,6 +23,17 @@
 This may be in GitHub issues and labelled as Content
 We need to have access to all the content in one click!
 
+# SprintPlanning
+* [sprint planning 1](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning1)
+* [sprint planning 2](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning2)
+* [sprint planning 3](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning3)
+
+#SoftwareProcessReflection
+* [Reflection on the software engineering process](https://github.com/dayday520/UK-mouse/wiki/SoftwareProcessReflection)
+
+# testfile
+* [测试文档](https://github.com/dayday520/UK-mouse/wiki/%E6%B5%8B%E8%AF%95%E6%96%87%E6%A1%A3)
+
 # Scrum meeting 
 * [scrum meeting by 9.18](https://github.com/dayday520/UK-mouse/wiki/scrummeeting-1st-9.18)
 * [scrum meeting by 9.25](https://github.com/dayday520/UK-mouse/wiki/Scrummeeting-2nd-9.25)
@@ -49,13 +60,5 @@ We need to have access to all the content in one click!
 * Android Studio
 * Word
 * Telephone
-
-# SprintPlanning
-* [sprint planning 1](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning1)
-* [sprint planning 2](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning2)
-* [sprint planning 3](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning3)
-
-#SoftwareProcessReflection
-* [Reflection on the software engineering process](https://github.com/dayday520/UK-mouse/wiki/SoftwareProcessReflection)
 
 
