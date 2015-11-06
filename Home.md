@@ -10,6 +10,7 @@
 * Children can watch videos ,listen music and watch pictures in the app so that they can learn simple words in English.
 
 # 系统架构
+[架构](https://github.com/dayday520/UK-mouse/issues/2)
 # Idea Proposal
 * [idea proposal](https://github.com/dayday520/UK-mouse/wiki/idealproposal)
 
