@@ -15,13 +15,6 @@
 # Product Backlog
 * [product backlog](https://github.com/dayday520/UK-mouse/issues/1)
 
-#Architecture &Design
-* Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
-
-#Content
-* Link to the content (questionnaire, pictures, links etc…)
-This may be in GitHub issues and labelled as Content
-We need to have access to all the content in one click!
 
 # SprintPlanning
 * [sprint planning 1](https://github.com/dayday520/UK-mouse/wiki/SprintPlanning1)
@@ -42,6 +35,15 @@ We need to have access to all the content in one click!
 * [scrum meeting by 10.23](https://github.com/dayday520/UK-mouse/wiki/Scrummeeting10.25)
 
 #Demo & Retrospectives
+
+#Architecture &Design
+* Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
+#Content
+* Link to the content (questionnaire, pictures, links etc…)
+This may be in GitHub issues and labelled as Content
+We need to have access to all the content in one click!
+
 
 #Testing
 * Sprint1
