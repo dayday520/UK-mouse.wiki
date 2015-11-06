@@ -36,25 +36,14 @@
 * [scrum meeting by 10.16](https://github.com/dayday520/UK-mouse/wiki/Scrummeeting10.16)
 * [scrum meeting by 10.23](https://github.com/dayday520/UK-mouse/wiki/Scrummeeting10.25)
 
-#Demo & Retrospectives
-
-#Architecture &Design
-* Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
-
-#Content
-* Link to the content (questionnaire, pictures, links etc…)
-This may be in GitHub issues and labelled as Content
-We need to have access to all the content in one click!
-
 
 #Testing
 * Sprint1
 * Sprint2
 * Sprint3
 
-#Process description
-
 #Communications
+face to face
 
 #Calendar 
 
